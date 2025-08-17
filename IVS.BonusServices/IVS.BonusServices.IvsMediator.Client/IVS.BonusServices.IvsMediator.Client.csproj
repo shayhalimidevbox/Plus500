@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="IVS.Infrastructure.ServiceDiscovery.Abstractions" Version="1.0.*" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+    <PackageReference Include="Refit" Version="8.0.0" />
+    <PackageReference Include="Refit.HttpClientFactory" Version="8.0.0" />
+    <PackageReference Include="Refit.Newtonsoft.Json" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\DataHub\IVS.NotificationServices\IVS.NotificationService.Client\IVS.NotificationService.Client.csproj" />
+    <ProjectReference Include="..\..\NetStandardLibs\IVS.Enums\IVS.Enums.csproj" />
+  </ItemGroup>
+
+</Project>

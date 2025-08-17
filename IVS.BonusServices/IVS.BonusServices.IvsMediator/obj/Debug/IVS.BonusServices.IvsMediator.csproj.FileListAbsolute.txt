@@ -1,0 +1,414 @@
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\Common.Config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\connectionStrings.Config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\castle_BLL.Config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\wwDbResourceProvider.Config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\log4net.Config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\grpc_csharp_ext.x86.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\grpc_csharp_ext.x64.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\libgrpc_csharp_ext.x64.so
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\libgrpc_csharp_ext.x64.dylib
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.json
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.dll.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.exe
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.exe.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.rsp
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.exe
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.exe.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.rsp
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.AppContext.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Console.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.IO.Compression.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Net.Http.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Net.Sockets.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.ValueTuple.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Xml.XPath.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.exe
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.exe.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.rsp
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\VBCSCompiler.exe
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Antlr3.Runtime.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Antlr3.Runtime.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\AutoMapper.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Castle.Core.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Castle.Windsor.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Google.Protobuf.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Google.Protobuf.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.Api.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.Api.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FuturesTradingServices.Enums.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ConfigStore.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.NetExtensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ServiceDiscovery.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ServiceDiscovery.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\LinqKit.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\log4net.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Mvc.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Razor.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Optimization.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Net.Http.Formatting.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Http.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Http.WebHost.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Helpers.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.Deployment.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.Razor.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Http.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Options.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.Logging.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Net.Http.Headers.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Newtonsoft.Json.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Api.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Exporter.Console.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Extensions.Hosting.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Polly.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Polly.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\RabbitMQ.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\RabbitMQ.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.HttpClientFactory.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.Newtonsoft.Json.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\SevenZip.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\ICSharpCode.SharpZipLib.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\ICSharpCode.SharpZipLib.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Swashbuckle.Core.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Buffers.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.ComponentModel.Annotations.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Configuration.ConfigurationManager.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Memory.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Net.Http.Json.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Numerics.Vectors.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.AccessControl.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.Permissions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.Principal.Windows.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Text.Encodings.Web.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Text.Json.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.Tasks.Dataflow.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.ValueTuple.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\WebActivatorEx.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\WebGrease.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BLL.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.BonusService.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Common.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CommonLib.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Enums.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Logging.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.NotificationService.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.TelemetryHttpModule.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.Http.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.SqlClient.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Metrics.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Globalization.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.GeoIP2.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FileService.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\TimeZoneConverter.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\BouncyCastle.Crypto.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\FluentFTP.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\PhoneNumbers.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Renci.SshNet.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Web.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Utilities.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.Db.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.NotificationService.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BLL.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CommonLib.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Common.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.dll.config
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Enums.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Logging.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.BonusService.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.TelemetryHttpModule.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.Http.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.SqlClient.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Globalization.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.GeoIP2.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\FluentFTP.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Web.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Utilities.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.Db.xml
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.csproj.AssemblyReference.cache
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.csproj.CoreCompileInputs.cache
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.Bonu.DFC13481.Up2Date
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\Common.Config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\connectionStrings.Config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\castle_BLL.Config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\wwDbResourceProvider.Config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Config\log4net.Config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\grpc_csharp_ext.x86.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\grpc_csharp_ext.x64.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\libgrpc_csharp_ext.x64.so
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\libgrpc_csharp_ext.x64.dylib
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.json
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.dll.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.exe
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.exe.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csc.rsp
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.exe
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.exe.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\csi.rsp
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.exe
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.exe.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\vbc.rsp
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\VBCSCompiler.exe
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Antlr3.Runtime.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Antlr3.Runtime.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\AutoMapper.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Castle.Core.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Castle.Windsor.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.Api.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Grpc.Core.Api.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FuturesTradingServices.Enums.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ConfigStore.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.NetExtensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Rabbit.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ServiceDiscovery.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ServiceDiscovery.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\LinqKit.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\log4net.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Mvc.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Razor.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Optimization.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Net.Http.Formatting.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Http.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Http.WebHost.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.Helpers.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.Deployment.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.Razor.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Web.WebPages.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Http.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Options.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.Logging.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Net.Http.Headers.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Newtonsoft.Json.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Api.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Exporter.Console.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Extensions.Hosting.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Polly.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Polly.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\RabbitMQ.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.HttpClientFactory.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Refit.Newtonsoft.Json.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\SevenZip.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\ICSharpCode.SharpZipLib.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\ICSharpCode.SharpZipLib.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Swashbuckle.Core.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Buffers.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.ComponentModel.Annotations.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Configuration.ConfigurationManager.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Memory.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Net.Http.Json.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Numerics.Vectors.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.AccessControl.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.Permissions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Security.Principal.Windows.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Text.Encodings.Web.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Text.Json.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.Tasks.Dataflow.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.ValueTuple.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\WebActivatorEx.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\WebGrease.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BLL.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.BonusService.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Common.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CommonLib.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Enums.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Logging.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.NotificationService.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.AspNet.TelemetryHttpModule.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.Http.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\OpenTelemetry.Instrumentation.SqlClient.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Metrics.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Globalization.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.GeoIP2.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FileService.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\TimeZoneConverter.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\BouncyCastle.Crypto.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\FluentFTP.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\PhoneNumbers.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Renci.SshNet.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Web.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Utilities.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.Db.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.NotificationService.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BLL.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CommonLib.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Common.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.DAL.dll.config
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Enums.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Logging.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.BonusService.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.BonusServices.IvsMediator.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Globalization.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.GeoIP2.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\EFExtensions.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\FluentFTP.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MsgPack.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Web.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Westwind.Utilities.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\MaxMind.Db.xml
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.csproj.AssemblyReference.cache
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.csproj.CoreCompileInputs.cache
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.Bonu.DFC13481.Up2Date
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\obj\Debug\IVS.BonusServices.IvsMediator.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ConfigStore.json
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Buffers.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Memory.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Consul.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.ConfigStore.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.Infrastructure.Tracing.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.IO.Pipelines.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.Channels.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\System.Threading.RateLimiting.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CurrenciesService.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.InstrumentsService.NetStandard.Client.Abstractions.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FeedService.Client.NetStandard.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.CurrenciesService.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.InstrumentsService.NetStandard.Client.Abstractions.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator\bin\IVS.FeedService.Client.NetStandard.pdb

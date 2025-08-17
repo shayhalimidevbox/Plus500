@@ -1,0 +1,760 @@
+2025-06-12 08:59:07,579  INFO MESSAGE: Initializing Config Store with options
+{
+  "AgentUrl": "http://consul-dev.plus500.com:8500",
+  "AccessToken": null,
+  "ValidateAccessOnStart": true,
+  "PollForChanges": true,
+  "PollInterval": "00:00:05",
+  "PollConflictedKeys": true,
+  "UseConfigProvider": true,
+  "ConfigProviderOptions": {
+    "Collection": "bonus/service",
+    "AdditionalKeys": [],
+    "ThrowOnPrefetchFailure": true
+  }
+}
+2025-06-12 08:59:07,816  INFO MESSAGE: Consul KV store root key access verified
+2025-06-12 08:59:08,271  INFO MESSAGE: Initializing ParentBasedProbabilitySampler with DefaultProbability=1, ProbabilitiesByName=[/Health=0, http+//consul-dev.plus500.com+8500/v1/txn?wait=Redacted=1]
+2025-06-12 08:59:08,283  INFO MESSAGE: ParentBasedProbabilitySampler initialized
+2025-06-12 08:59:08,376  INFO MESSAGE: RabbitMQ Client is trying to connect
+2025-06-12 08:59:08,426  INFO MESSAGE: RabbitMQ Client is trying to connect
+2025-06-12 08:59:08,521  INFO MESSAGE: RabbitMQ Client acquired a persistent connection to 'rmq-dev.plus500.com:5672' and is subscribed to failure events
+2025-06-12 08:59:08,521  INFO MESSAGE: RabbitMQ Client acquired a persistent connection to 'rmq-dev.plus500.com:5672' and is subscribed to failure events
+2025-06-12 08:59:08,642  INFO MESSAGE: Publisher connected successfully
+2025-06-12 08:59:08,643  WARN MESSAGE: In order to use Mirror Queue, Auto Delete should be disabled. Will use AutoDelete=false
+2025-06-12 08:59:08,643  WARN MESSAGE: In order to use Mirror Queue, Auto Delete should be disabled. Will use AutoDelete=false
+2025-06-12 08:59:08,682  INFO MESSAGE: Consumer amq.ctag-aOCZtL_5PMdCfn8nMmBnrg Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,682  INFO MESSAGE: Consumer amq.ctag-yESQ6KF5p1bZem4SdriuiA Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,682  INFO MESSAGE: Consumer amq.ctag-4x64fccXGf8OcRL0jiv4Tw Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,682  INFO MESSAGE: Consumer amq.ctag-w2u41UMdiL49JdHG3eDthg Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,683  INFO MESSAGE: Consumer amq.ctag-5NBgaOANHmI00O9s1tk7iQ Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,685  INFO MESSAGE: Consumer amq.ctag-AH2f_LU9iUsuTJwgoCJCeA Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,687  INFO MESSAGE: Consumer amq.ctag-P7ec52zzwJnFyyPoT_IUYw Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,689  INFO MESSAGE: Consumer amq.ctag--_iYupGsbFXaShxGT2Rs3w Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,691  INFO MESSAGE: Consumer amq.ctag-5rA6gzBqz7VipM-CjCe7RQ Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,693  INFO MESSAGE: Consumer amq.ctag-9Ra6A7t7D4L8KLb53DS7Eg Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,696  INFO MESSAGE: Consumer amq.ctag-mXXOaWjUKvDQ3rMa2ngJ1w Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,697  INFO MESSAGE: Consumer amq.ctag-nOCB-z5tvf5Mou59yxv5dw Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,699  INFO MESSAGE: Consumer amq.ctag-kyTGfhIHSsiOV1vTBg3oHg Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,700  INFO MESSAGE: Consumer amq.ctag-ZuTi8eES1Owt5auIn6bSdA Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,702  INFO MESSAGE: Consumer amq.ctag-wftFsJxiixd3nIMYufk7aQ Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,704  INFO MESSAGE: Consumer amq.ctag-loiGYY-ACVfgpZVdZUeUjA Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,706  INFO MESSAGE: Consumer amq.ctag-RzDZ6DlNlfoIG6mq1RvIeA Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,709  INFO MESSAGE: Consumer amq.ctag-6vRYjFnWguNWS0tExdqETw Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,710  INFO MESSAGE: Consumer amq.ctag-1kJ_3y6N9Eh1DtZArY0WBg Registered to queue CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,713  INFO MESSAGE: Consumer amq.ctag-3s-anO1XMaeXdLpwpGB53w Registered to queue FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:08,728  INFO MESSAGE: Successfully started consuming from CashierService.Events.IVS.BonusService.Dev
+2025-06-12 08:59:08,729  INFO MESSAGE: Successfully started consuming from FuturesTradingEvents.IVS.BonusService.Dev
+2025-06-12 08:59:09,607  WARN MESSAGE: No store type was specified for the decimal property 'BonusAmountInUserCurrency' on entity type 'BonusAllocation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,607  WARN MESSAGE: No store type was specified for the decimal property 'RemainingAmountInUserCurrency' on entity type 'BonusAllocation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,607  WARN MESSAGE: No store type was specified for the decimal property 'AmountInUserCurrency' on entity type 'BonusAllocationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,608  WARN MESSAGE: No store type was specified for the decimal property 'RemainingAmountInUserCurrency' on entity type 'BonusAllocationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,608  WARN MESSAGE: No store type was specified for the decimal property 'BonusAmountInUsd' on entity type 'BonusConfiguration'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,609  WARN MESSAGE: No store type was specified for the decimal property 'MaxAllocationAmountInUsd' on entity type 'BonusConfiguration'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,609  WARN MESSAGE: No store type was specified for the decimal property 'MinDepositAmountInUsd' on entity type 'BonusConfiguration'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,609  WARN MESSAGE: No store type was specified for the decimal property 'SupportAgentMaxPercentage' on entity type 'BonusConfiguration'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,609  WARN MESSAGE: No store type was specified for the decimal property 'SupportManagerMaxPercentage' on entity type 'BonusConfiguration'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,609  WARN MESSAGE: No store type was specified for the decimal property 'BonusAmountInUsd' on entity type 'BonusConfigurationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,610  WARN MESSAGE: No store type was specified for the decimal property 'MaxAllocationAmountInUsd' on entity type 'BonusConfigurationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,611  WARN MESSAGE: No store type was specified for the decimal property 'MinDepositAmountInUsd' on entity type 'BonusConfigurationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,611  WARN MESSAGE: No store type was specified for the decimal property 'SupportAgentMaxPercentage' on entity type 'BonusConfigurationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:09,611  WARN MESSAGE: No store type was specified for the decimal property 'SupportManagerMaxPercentage' on entity type 'BonusConfigurationLog'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-06-12 08:59:10,272  INFO MESSAGE: Application started. Press Ctrl+C to shut down.
+2025-06-12 08:59:10,273  INFO MESSAGE: Hosting environment: Development
+2025-06-12 08:59:10,273  INFO MESSAGE: Content root path: C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.BonusService
+Activity.TraceId:            3620f1288da82dad5f5b474bf1494387
+Activity.SpanId:             c6cd1afd3a6c9e10
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.3293018Z
+Activity.Duration:           00:00:00.1228653
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 301
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            52638dd700f33407579898daac97b79b
+Activity.SpanId:             691556b489bde4b6
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        IVSBonusesDev
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:10.3920789Z
+Activity.Duration:           00:00:00.0917908
+Activity.Tags:
+    db.system: mssql
+    db.name: IVSBonusesDev
+    server.address: ag1-listener.plus500.com
+    db.statement: SELECT [b].[BonusConfigurationId], [b].[BonusAmountInUsd], [b].[BonusType], [b].[CreationDate], [b].[EventType], [b].[IsEnabled], [b].[MaxAllocationAmountInUsd], [b].[MaxBonusCountPerUser], [b].[MinDepositAmountInUsd], [b].[ModifiedDate], [b].[Name], [b].[Revision], [b].[SupportAgentMaxPercentage], [b].[SupportManagerMaxPercentage], [b].[TimeToLiveDays]
+FROM [BonusConfigurations] AS [b]
+Instrumentation scope (ActivitySource):
+    Name: OpenTelemetry.Instrumentation.SqlClient
+    Version: 1.11.0-beta.2
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            f69cca36e2c867dcfa579cc7b6414cec
+Activity.SpanId:             3b1b4267f3d3e00a
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.4387120Z
+Activity.Duration:           00:00:00.1020813
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger/index.html
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            da888b98448be27385af97c28fa1a1f3
+Activity.SpanId:             58ee68f6380e105c
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.5562074Z
+Activity.Duration:           00:00:00.0247651
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger/swagger-ui-standalone-preset.js
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            f219bfcb7c36d9db835dbd71cede57d9
+Activity.SpanId:             3503f3a0fd846f1b
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.5562998Z
+Activity.Duration:           00:00:00.0246727
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger/swagger-ui.css
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            beaafaef95103891ed26d2ea6aa36ea3
+Activity.SpanId:             ecc5136c819b72df
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.5563021Z
+Activity.Duration:           00:00:00.0521523
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger/swagger-ui-bundle.js
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            55eada03ba411598df97a0143557c318
+Activity.SpanId:             abc9b67ac57b9322
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        IVSBonusesDev
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:10.9389728Z
+Activity.Duration:           00:00:00.0338915
+Activity.Tags:
+    db.system: mssql
+    db.name: IVSBonusesDev
+    server.address: ag1-listener.plus500.com
+    db.statement: SELECT [b].[BonusAllocationId], [b].[AssignedByAdminId], [b].[BonusAmountInUserCurrency], [b].[BonusConfigurationId], [b].[Comment], [b].[CreationDate], [b].[ExpiryDate], [b].[LastUpdateDate], [b].[RemainingAmountInUserCurrency], [b].[Revision], [b].[Status], [b].[UserRoleId], [b0].[BonusConfigurationId], [b0].[Revision], [b0].[BonusAmountInUsd], [b0].[BonusType], [b0].[CreationDate], [b0].[EventType], [b0].[IsEnabled], [b0].[MaxAllocationAmountInUsd], [b0].[MaxBonusCountPerUser], [b0].[MinDepositAmountInUsd], [b0].[Name], [b0].[SupportAgentMaxPercentage], [b0].[SupportManagerMaxPercentage], [b0].[TimeToLiveDays]
+FROM [BonusAllocations] AS [b]
+INNER JOIN [BonusConfigurationsLog] AS [b0] ON [b].[BonusConfigurationId] = [b0].[BonusConfigurationId] AND [b].[Revision] = [b0].[Revision]
+WHERE [b].[CreationDate] >= @__request_MinCreationDate_0 AND [b0].[BonusType] IN (
+    SELECT [r].[value]
+    FROM OPENJSON(@__request_BonusTypes_1) WITH ([value] smallint ?) AS [r]
+) AND [b].[Status] IN (
+    SELECT [r0].[value]
+    FROM OPENJSON(@__request_Status_2) WITH ([value] int ?) AS [r0]
+)
+Instrumentation scope (ActivitySource):
+    Name: OpenTelemetry.Instrumentation.SqlClient
+    Version: 1.11.0-beta.2
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            db2d01b0d26aa981effdae2b17d53525
+Activity.SpanId:             ca13417d40293252
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        IVSBonusesDev
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:11.0186985Z
+Activity.Duration:           00:00:00.0022813
+Activity.Tags:
+    db.system: mssql
+    db.name: IVSBonusesDev
+    server.address: ag1-listener.plus500.com
+    db.statement: SELECT [b].[BonusAllocationId], [b].[AssignedByAdminId], [b].[BonusAmountInUserCurrency], [b].[BonusConfigurationId], [b].[Comment], [b].[CreationDate], [b].[ExpiryDate], [b].[LastUpdateDate], [b].[RemainingAmountInUserCurrency], [b].[Revision], [b].[Status], [b].[UserRoleId], [b0].[BonusConfigurationId], [b0].[Revision], [b0].[BonusAmountInUsd], [b0].[BonusType], [b0].[CreationDate], [b0].[EventType], [b0].[IsEnabled], [b0].[MaxAllocationAmountInUsd], [b0].[MaxBonusCountPerUser], [b0].[MinDepositAmountInUsd], [b0].[Name], [b0].[SupportAgentMaxPercentage], [b0].[SupportManagerMaxPercentage], [b0].[TimeToLiveDays]
+FROM [BonusAllocations] AS [b]
+INNER JOIN [BonusConfigurationsLog] AS [b0] ON [b].[BonusConfigurationId] = [b0].[BonusConfigurationId] AND [b].[Revision] = [b0].[Revision]
+WHERE [b].[CreationDate] >= @__request_MinCreationDate_0 AND [b0].[BonusType] IN (
+    SELECT [r].[value]
+    FROM OPENJSON(@__request_BonusTypes_1) WITH ([value] smallint ?) AS [r]
+) AND [b].[Status] IN (
+    SELECT [r0].[value]
+    FROM OPENJSON(@__request_Status_2) WITH ([value] int ?) AS [r0]
+)
+Instrumentation scope (ActivitySource):
+    Name: OpenTelemetry.Instrumentation.SqlClient
+    Version: 1.11.0-beta.2
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+2025-06-12 08:59:11,022  INFO MESSAGE: RabbitMQ Client is trying to connect
+2025-06-12 08:59:11,037  INFO MESSAGE: RabbitMQ Client acquired a persistent connection to 'rmq-dev.plus500.com:5672' and is subscribed to failure events
+2025-06-12 08:59:11,048  WARN MESSAGE: In order to use Mirror Queue, Auto Delete should be disabled. Will use AutoDelete=false
+2025-06-12 08:59:11,056  INFO MESSAGE: Consumer amq.ctag-1bEaqwxPolJT06yqUmMpKA Registered to queue IVS.BonusService.EventsBonusService1.Dev
+Activity.TraceId:            5e9a771a85611ff7cb9436355baaac10
+Activity.SpanId:             69ae75eb4d5c01f2
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        GET
+Activity.Kind:               Server
+Activity.StartTime:          2025-06-12T08:59:10.8091878Z
+Activity.Duration:           00:00:00.2496016
+Activity.Tags:
+    server.address: localhost
+    server.port: 44318
+    http.request.method: GET
+    url.scheme: https
+    url.path: /swagger/v1/swagger.json
+    network.protocol.version: 2
+    user_agent.original: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: Microsoft.AspNetCore
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+2025-06-12 08:59:11,061  INFO MESSAGE: Consumer amq.ctag-yuE6kw--AU6CfwM-yKxWMw Registered to queue IVS.BonusService.EventsBonusService1.Dev
+2025-06-12 08:59:11,066  INFO MESSAGE: Consumer amq.ctag-SXzVOvIGdy16kCu0lQ5TSQ Registered to queue IVS.BonusService.EventsBonusService1.Dev
+2025-06-12 08:59:11,072  INFO MESSAGE: Consumer amq.ctag-viNZ6cG8z_vCh33y8GH8hw Registered to queue IVS.BonusService.EventsBonusService1.Dev
+2025-06-12 08:59:11,077  INFO MESSAGE: Consumer amq.ctag-sY9v8nc3V2GUhCos6pooEQ Registered to queue IVS.BonusService.EventsBonusService1.Dev
+2025-06-12 08:59:11,082  INFO MESSAGE: Successfully started consuming from IVS.BonusService.EventsBonusService1.Dev
+Activity.TraceId:            fb038144e8e205e3dbb7a2033d9df4c9
+Activity.SpanId:             349566f7733e5e73
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:12.8500353Z
+Activity.Duration:           00:00:00.0145025
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            9d3768767ef83d289ac550894d1b1525
+Activity.SpanId:             726163727143a7a4
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:17.8832644Z
+Activity.Duration:           00:00:00.0034814
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            d06e5b4adf22594425fca64bb2c5b6c1
+Activity.SpanId:             39bd8ca8592f4877
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:22.8941190Z
+Activity.Duration:           00:00:00.0037448
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            2e12c967f49a8eab3a25eb854d18eafd
+Activity.SpanId:             a45609795f96618b
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:27.8989427Z
+Activity.Duration:           00:00:00.0027691
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            f70302fc8e66bcf2a08c20eb790e6fd2
+Activity.SpanId:             2615228fba71b504
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:32.9156293Z
+Activity.Duration:           00:00:00.0033098
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            e3b33dbf658b51c270a726a88993d614
+Activity.SpanId:             70567e9a503752a4
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:37.9215217Z
+Activity.Duration:           00:00:00.0026331
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            5b7950ec36b55ee021d4341c518d5441
+Activity.SpanId:             81b83315807b63a0
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:42.9266942Z
+Activity.Duration:           00:00:00.0032325
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            4f9f7ecf9ad883d70b6b01c9136af714
+Activity.SpanId:             10043fb90ad48e70
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:47.9448762Z
+Activity.Duration:           00:00:00.0030750
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            bb835f7ba4a30adedaabf9c402725b89
+Activity.SpanId:             7f3ad4d61b16dc40
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:52.9562769Z
+Activity.Duration:           00:00:00.0031318
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            8451887edc04b6b54598247c34da3640
+Activity.SpanId:             553b590d2a800528
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T08:59:57.9660457Z
+Activity.Duration:           00:00:00.0028111
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            61a05cd2ba036812fa79ae95874c5346
+Activity.SpanId:             f445f06b52f40040
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:02.9782099Z
+Activity.Duration:           00:00:00.0030204
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            f072be318f1e9d44aaa51d2e1de030a3
+Activity.SpanId:             50dc3cba7df8d7ef
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:07.9969535Z
+Activity.Duration:           00:00:00.0027438
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            e35f986465338b3b5f84f301dcea07e6
+Activity.SpanId:             7a13e1f5b1c9bb42
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:13.0122606Z
+Activity.Duration:           00:00:00.0032695
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            03d4cf902fefcfe7fe016a7d1c5c713d
+Activity.SpanId:             c8a7b607902c4b7d
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:18.0293494Z
+Activity.Duration:           00:00:00.0034602
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            8667a4d283953a46b52d5ddf50175e41
+Activity.SpanId:             dc4b2e1de60a78f9
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:23.0448084Z
+Activity.Duration:           00:00:00.0025726
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            aafa1704853cfed67b1e8793f44daa5c
+Activity.SpanId:             5567b69ddd3cbf6f
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:28.0499544Z
+Activity.Duration:           00:00:00.0031960
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            8a78d183f99193c3e15495a45e776372
+Activity.SpanId:             862a0808e66f581f
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:33.0687248Z
+Activity.Duration:           00:00:00.0024267
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            09148949628136cfe1527db4fb3ba03e
+Activity.SpanId:             a5be918dd9bb09eb
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:38.0875419Z
+Activity.Duration:           00:00:00.0023556
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            b159d200a268f472b2a4ba7dfd53ed03
+Activity.SpanId:             8ef07494f2ff9883
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:43.1063732Z
+Activity.Duration:           00:00:00.0026706
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySource):
+    Name: System.Net.Http
+Resource associated with Activity:
+    service.name: IVS.BonusesServices.BonusService
+    service.instance.id: BonusService1
+    telemetry.sdk.name: opentelemetry
+    telemetry.sdk.language: dotnet
+    telemetry.sdk.version: 1.11.2
+
+Activity.TraceId:            8507cc85ce30863773a15e971bf3ff95
+Activity.SpanId:             e9524ae8ba16bb1f
+Activity.TraceFlags:         Recorded
+Activity.DisplayName:        PUT
+Activity.Kind:               Client
+Activity.StartTime:          2025-06-12T09:00:48.1197051Z
+Activity.Duration:           00:00:00.0025170
+Activity.Tags:
+    http.request.method: PUT
+    server.address: consul-dev.plus500.com
+    server.port: 8500
+    url.full: http://consul-dev.plus500.com:8500/v1/txn?wait=Redacted
+    network.protocol.version: 1.1
+    http.response.status_code: 200
+Instrumentation scope (ActivitySour

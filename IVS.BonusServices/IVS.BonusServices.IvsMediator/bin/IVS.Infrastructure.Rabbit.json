@@ -1,0 +1,32 @@
+{
+  "Endpoints": {
+    "Default": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Default/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Default/Password}}"
+    },
+    "Broker": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Broker/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Broker/Password}}"
+    },
+    "Notifications": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Notifications/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Notifications/Password}}"
+    },
+    "Retention": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Retention/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Retention/Password}}"
+    },
+    "Feeds": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Feeds/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Feeds/Password}}"
+    },
+    "Visits": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Visits/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Visits/Password}}"
+    },
+    "Default2": {
+      "Username": "{{seckey:Infrastructure/Rabbit/Default2/Username}}",
+      "Password": "{{seckey:Infrastructure/Rabbit/Default2/Password}}"
+    }
+  }
+}

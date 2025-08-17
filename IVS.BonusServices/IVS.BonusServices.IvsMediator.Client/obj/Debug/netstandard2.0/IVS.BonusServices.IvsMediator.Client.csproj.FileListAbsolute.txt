@@ -1,0 +1,30 @@
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.deps.json
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.Enums.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.NotificationService.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.NotificationService.Client.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.Enums.pdb
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.csproj.AssemblyReference.cache
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.AssemblyInfoInputs.cache
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.AssemblyInfo.cs
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.csproj.CoreCompileInputs.cache
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.Bonu.346CD8F6.Up2Date
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500 Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.deps.json
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.Enums.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.NotificationService.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.NotificationService.Client.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\bin\Debug\netstandard2.0\IVS.Enums.pdb
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.csproj.AssemblyReference.cache
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.AssemblyInfoInputs.cache
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.AssemblyInfo.cs
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.csproj.CoreCompileInputs.cache
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.Bonu.346CD8F6.Up2Date
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.dll
+C:\Users\shay.halimi\Plus500Repository\Server\IVS.BonusServices\IVS.BonusServices.IvsMediator.Client\obj\Debug\netstandard2.0\IVS.BonusServices.IvsMediator.Client.pdb

@@ -1,0 +1,3 @@
+{
+  "AccessToken" : "{{seckey:Infrastructure/ConfigStore/AccessToken}}"
+}

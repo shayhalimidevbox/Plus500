@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "CLeG4SmXVGNXok7N9Y50BRmKzzVGbMUDeoo6EE9Xzd4=",
+  "Source": "IVS.BonusServices.BonusService",
+  "BasePath": "_content/IVS.BonusServices.BonusService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
